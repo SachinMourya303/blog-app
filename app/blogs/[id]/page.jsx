@@ -43,13 +43,13 @@ const page = ({params}) => {
         <h1 className='my-8 text-[26px] font-semibold'>Introduction</h1>
         <p>{data.description}</p>
         <h3 className='my-5 text-[18px] font-semibold'>Step 1: Self-Reflection and Goal Setting</h3>
-        <p className='my-3'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum harum asperiores consectetur. Consequatur, fugiat atque. Sequi ea nulla dolor laboriosam</p>
-        <h3 className='my-5 text-[18px] font-semibold'>Step 2: Self-Reflection and Goal Setting</h3>
-        <p className='my-3'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum harum asperiores consectetur. Consequatur, fugiat atque. Sequi ea nulla dolor laboriosam</p>
-        <h3 className='my-5 text-[18px] font-semibold'>Step 3: Self-Reflection and Goal Setting</h3>
-        <p className='my-3'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum harum asperiores consectetur. Consequatur, fugiat atque. Sequi ea nulla dolor laboriosam</p>
+        <p className='my-3'>Explore the power of self-reflection and goal setting to unlock personal growth. Learn how evaluating your progress and defining clear objectives can transform your life.</p>
+        <h3 className='my-5 text-[18px] font-semibold'>Step 2: Improve Yourself</h3>
+        <p className='my-3'>Take charge of your growth and unlock your full potential. Learn strategies and habits that help you continuously improve yourself every day.</p>
+        <h3 className='my-5 text-[18px] font-semibold'>Step 3: Learn Something New Everyday</h3>
+        <p className='my-3'>Embrace curiosity and make learning a daily habit. Discover new skills, ideas, and knowledge to keep growing every day.</p>
         <h3 className='my-5 text-[18px] font-semibold'>Conclusion : </h3>
-        <p className='my-3'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum harum asperiores consectetur. Consequatur, fugiat atque. Sequi ea nulla dolor laboriosam</p>
+        <p className='my-3'>Embracing self-improvement, daily learning, and clear goal setting empowers you to grow continuously. By reflecting on your progress and striving to improve, you create a path toward a more fulfilling and successful life.</p>
         <div className='my-24'>
             <p className='text-black font-semibold my-4'>Share this article on social media</p>
             <div className='flex'>

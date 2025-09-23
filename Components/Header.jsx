@@ -29,7 +29,7 @@ const Header = () => {
       </div>
       <div className='text-center my-8'>
         <h1 className='text-3xl sm:text-5xl font-medium'>Latest Blogs</h1>
-        <p className='mt-10 max-w-[740px] m-auto text-xs sm:text-base'>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptates saepe vel quasi neque deleniti quae. Nam placeat incidunt dolor delectus!</p>
+        <p className='mt-10 max-w-[740px] m-auto text-xs sm:text-base'>Discover and share stories, insights, and ideas on our dynamic blog platform. Stay inspired with fresh content from diverse voices every day!</p>
         <form onSubmit={onSubmitHandler} className='flex justify-between max-w-[500px] scale-75 sm:scale-100 mx-auto mt-10 border border-black shadow-[-7px_7px_0px_#000000]'>
           <input onChange={(e) => setEmail(e.target.value)} value={email} className='pl-4 outline-none' type="email" placeholder='Enter your email...' />
           <button type='submit' className='border-l border-black py-4 px-4 sm:px-8 active:bg-gray-600 active:text-white'>Subscribe</button>
